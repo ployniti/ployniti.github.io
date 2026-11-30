@@ -19,5 +19,15 @@ Serve this directory with any static server, for example `python -m http.server 
 
 GitHub Pages should serve the root of the `main` branch. No build step, package installation, API key, or form service is needed. `.nojekyll` enables plain static serving.
 
-Edit `index.html` for content, `styles.css` for design, and `script.js` for navigation and the email copy action. Replace `resume.pdf` when a newer resume is available, and update the corresponding on-page claims. Google Fonts are optional; local font fallbacks keep the page readable if they are unavailable.
+### Update the downloadable resume
+
+1. Replace the single file **`resume.pdf` in the repository root** with the new PDF, keeping that exact filename.
+2. Commit and push the replacement to `main` (or upload the replacement through GitHub).
+3. GitHub Pages publishes the replacement. Every resume link uses this same file; no HTML edits, link changes, or build commands are needed.
+
+The prominent **Download resume** button and the contact section both download it as `Ploy-Nitipiyaroj-Resume.pdf`. **Read the full resume** opens that same PDF for viewing. If a browser temporarily shows the old PDF after deployment, refresh it to clear its cached copy.
+
+Replacing the PDF updates the resume download. The page’s biography and experience are maintained separately in `index.html`.
+
+Edit `index.html` for page content, `styles.css` for design, and `script.js` for navigation and the email copy action. Google Fonts are optional; local font fallbacks keep the page readable if they are unavailable.
 Personal Website
