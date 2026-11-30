@@ -31,7 +31,9 @@ Replacing the PDF updates the resume download. The page’s biography and experi
 
 ### Portrait and layout
 
-`assets/ploy-portrait.webp` is an optimized copy of the supplied photo. The portrait framing is controlled with CSS in `styles.css`; the photo itself has not been retouched. The opening data illustration is retained, while the rest of the page uses open editorial sections instead of repeated cards.
+`assets/ploy-portrait.webp` is an optimized copy of the supplied photo. The portrait framing is controlled with CSS in `styles.css`; the photo itself has not been retouched. The opening data illustration is retained, followed by a compact introduction, selected contributions, career history, technical skills, and code and writing links.
+
+Navigation follows the page’s reading order. Section links move keyboard focus to their destination headings, Escape closes the mobile menu and restores button focus, and every navigation link remains visible when JavaScript is unavailable. The layout respects reduced-motion preferences.
 
 Edit `index.html` for page content, `styles.css` for design, and `script.js` for navigation and the email copy action. Google Fonts are optional; local font fallbacks keep the page readable if they are unavailable.
 Personal Website
