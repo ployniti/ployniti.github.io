@@ -29,5 +29,9 @@ The prominent **Download resume** button and the contact section both download i
 
 Replacing the PDF updates the resume download. The page’s biography and experience are maintained separately in `index.html`.
 
+### Portrait and layout
+
+`assets/ploy-portrait.webp` is an optimized copy of the supplied photo. The portrait framing is controlled with CSS in `styles.css`; the photo itself has not been retouched. The opening data illustration is retained, while the rest of the page uses open editorial sections instead of repeated cards.
+
 Edit `index.html` for page content, `styles.css` for design, and `script.js` for navigation and the email copy action. Google Fonts are optional; local font fallbacks keep the page readable if they are unavailable.
 Personal Website
